@@ -1,3 +1,4 @@
 Git practice — Topic 0.2
 
 This text starts on a new line.
+Remote repositories protect work from local machine failure
