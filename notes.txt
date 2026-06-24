@@ -2,3 +2,5 @@ Git practice — Topic 0.2
 
 This text starts on a new line.
 Remote repositories protect work from local machine failure
+25 of June
+A git branch is new line of the current code
